@@ -1,0 +1,31 @@
+{% extends "tasks/base.html" %}
+
+{% block title %}
+Главная — TaskBoard
+{% endblock %}
+
+{% block content %}
+
+<section class="welcome">
+
+    <div class="ornament">◆</div>
+
+    <h2>Добро пожаловать</h2>
+
+    <p>
+        Большие цели начинаются с маленьких шагов.
+        <br>
+        Организуйте свои задачи и следите за прогрессом.
+    </p>
+
+    <a href="{% url 'task_list' %}" class="btn-primary">
+        Начать работу →
+    </a>
+
+    <div class="motto">
+        Disce. Age. Vince.
+    </div>
+
+</section>
+
+{% endblock %}

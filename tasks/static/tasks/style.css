@@ -1,0 +1,134 @@
+/* ===== Общие настройки ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Страница ===== */
+
+body {
+    background-color: #F5F1E8;
+    color: #2D2A26;
+    font-family: "Inter", sans-serif;
+    min-height: 100vh;
+}
+
+/* ===== Шапка ===== */
+
+.header {
+    text-align: center;
+    padding: 60px 20px 30px;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 64px;
+    color: #7A5C3E;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #6A655F;
+    font-style: italic;
+}
+
+/* ===== Основной контейнер ===== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+/* ===== Приветственный блок ===== */
+
+.welcome {
+    max-width: 760px;
+    margin: 30px auto;
+    padding: 50px 25px;
+    background-color: #FFFDFA;
+    border: 1px solid #E3D9C9;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(45, 42, 38, 0.06);
+}
+
+.welcome h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 44px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    color: #6A655F;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ===== Декоративный элемент ===== */
+
+.ornament {
+    color: #B89A67;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* ===== Основная кнопка ===== */
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 32px;
+    background-color: #7A5C3E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #62492F;
+    transform: translateY(-2px);
+}
+
+/* ===== Латинский девиз ===== */
+
+.motto {
+    margin-top: 30px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #9A8465;
+}
+
+/* ===== Список задач ===== */
+
+.btn-primary {
+    text-decoration: none;
+}
+
+.task-card {
+    background-color: #FFFDFA;
+    border: 1px solid #E3D9C9;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.task-card h3 {
+    color: #7A5C3E;
+    margin-bottom: 12px;
+}
+
+.task-card p {
+    color: #6A655F;
+    line-height: 1.8;
+}

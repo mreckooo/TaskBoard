@@ -1,0 +1,31 @@
+{% extends "tasks/base.html" %}
+
+{% block title %}
+Мои задачи — TaskBoard
+{% endblock %}
+
+{% block content %}
+
+<h2>Мои задачи</h2>
+
+{% for task in tasks %}
+
+    <div class="task-card">
+
+        <h3>{{ task.title }}</h3>
+
+        <p>{{ task.description }}</p>
+
+        <p>Статус: {{ task.get_status_display }}</p>
+
+        <p>Создано: {{ task.created_at|date:"d.m.Y" }}</p>
+
+    </div>
+
+{% empty %}
+
+    <p>У вас пока нет задач.</p>
+
+{% endfor %}
+
+{% endblock %}
